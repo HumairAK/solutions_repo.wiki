@@ -6,6 +6,6 @@
 * The search bar now passes the search query to the exam page. 
 * New dependencies installed are listed in package.json 
 * Server files have been split in to: /bin/server.js  (server setup), app.js (most of the server code, non routing related), /routes/* (all routing code). 
-* All html pages have been converted into handle bar templates (views), partials folder contains generic code, layouts folder contains our base html code, and the rest are the same as before without redundancy. 
+* All html pages have been converted into handle bar templates (views), partials folder contains generic code, layouts folder contains our base html code, and the rest are the same as before minus the redundancy. 
 
 Humair
