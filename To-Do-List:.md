@@ -16,6 +16,6 @@ Waref:
 
 Kumar:
  * add exam id to each question returned. ? PENDING
- * 5. solutions ? CURRENTLY WORKING ON -- need to add field for solutions provider, and updating.
- * 7. add university field to courses, exams ? PENDING
- * 9.
+ * solutions ? CURRENTLY WORKING ON -- need to add field for solutions provider, and updating.
+ * add university field to courses, exams ? PENDING
+ * 
