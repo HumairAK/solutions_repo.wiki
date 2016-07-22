@@ -3,17 +3,20 @@ Humair:
 * Finish Admin Panel
 * Add server callbacks
 * Add solutions page
+* Front end validation
 
 
 Nana: 
 * Templating
 * Admin authentication/authorization
 * Session storage in db
+* Server validation (admin)
 
 Waref: 
 * Add solution post request
 * User profile get requests
 * First/Second/Third... year info
+* Server validation (add_solutions, comment)
 
 Kumar:
  * add exam id to each question returned. ? PENDING
