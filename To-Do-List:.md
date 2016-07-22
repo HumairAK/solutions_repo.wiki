@@ -5,6 +5,7 @@ Humair:
 * Add server callbacks
 * Add solutions page
 * Front end validation
+* Figure out why server hangs
 
 
 Nana: 
