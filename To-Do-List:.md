@@ -10,10 +10,16 @@ Humair:
 
 
 Nana: 
-* Templating
-* Admin authentication/authorization
-* Session storage in db
-* Server validation (admin)
+Templating (populate front-end):
+   * Populate the profile page with user info
+
+Admin: 
+   * Admin authentication/authorization
+   * Server validation (admin)
+
+* Session storage in db (done)
+   * Make use for recommendation system
+   * Other? (not sure)
 
 Waref: 
 * Add solution post request
