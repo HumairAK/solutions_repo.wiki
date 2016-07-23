@@ -12,17 +12,19 @@ Humair:
 Nana: 
 
 * Templating (populate front-end):
-   * Populate the profile page with user info (KINDA DONE- need more info)
-       * Need to add more fields to the user, figure out how to store those extra fields. Example: Comment History, Inbox, Following (courses, not users). Remove Friends.
+   * Populate the profile page with user info (KINDA DONE - need more info)
+
+       ****DATABASE : Need to add more fields to the user, figure out how to store those extra fields. Example: Comment History, Inbox, Following (courses, not users). Remove Friends.****
 
 
 * Admin: (DONE)
    * Admin authentication/authorization
    * Server validation (admin)
-   ****Admin panel: Needs to have a section where an admin can add a new admin
+
+   ****ADMIN PANEL : Needs to have a section where an admin can add a new admin****
    * For starter admin username and password, ask me or check the code. 
 
-* Session storage in db (done)
+* Session storage in db (DONE)
    * Make use for recommendation system
    * Other? (not sure)
 
