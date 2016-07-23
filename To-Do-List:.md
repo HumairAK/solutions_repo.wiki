@@ -6,6 +6,7 @@ Humair:
 * Add solutions page
 * Front end validation
 * Figure out why server hangs
+* Error handling (front-end, 404s, etc.)
 
 
 Nana: 
