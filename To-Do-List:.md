@@ -1,5 +1,6 @@
 Pending work:
- 
+Not assigned: Unit Testing
+
 Humair: 
 * Finish Admin Panel
 * Add server callbacks
