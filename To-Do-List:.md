@@ -10,6 +10,8 @@ Not assigned:
 
 Humair: 
 * Finish Admin Panel
+    * Need remove_user and remove_course (from database) to implement these functionalities
+    * Add admin panel
 * Add server callbacks
 * Add solutions page
 * Add_solution form
