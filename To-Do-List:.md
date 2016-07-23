@@ -18,7 +18,7 @@ Admin:
    * Admin authentication/authorization
    * Server validation (admin)
 
-* Session storage in db (done)
+Session storage in db (done)
    * Make use for recommendation system
    * Other? (not sure)
 
