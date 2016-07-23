@@ -2,11 +2,11 @@ Pending work:
 
 Not assigned: 
 
-**Unit Testing**
+ * **Unit Testing**
 
-**Search input parse to proper format** 
+ * **Search input parse to proper format** 
 
-**Searching users**
+ * **Searching users**
 
 Humair: 
 * Finish Admin Panel
