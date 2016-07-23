@@ -55,7 +55,7 @@ Kumar:
  * Edit user info
 
 
-**** Add ons (later) ****
+****Add ons (later)****
 
 * Add solutions history for user
 * Make it so that users can signin with their facebook accounts (something like that)
