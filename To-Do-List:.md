@@ -10,6 +10,7 @@ Humair:
 
 
 Nana: 
+
 Templating (populate front-end):
    * Populate the profile page with user info
 
