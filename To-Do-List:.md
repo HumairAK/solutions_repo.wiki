@@ -42,3 +42,4 @@ Kumar:
  * add university field to courses, exams ? PENDING
  * Remove Course functionality
  * Remove User functinality
+ * Edit user info
