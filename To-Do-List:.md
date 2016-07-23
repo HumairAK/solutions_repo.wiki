@@ -1,11 +1,15 @@
 Pending work:
 
-Not assigned: **Unit Testing**
+Not assigned: 
+**Unit Testing**
+**Search input parse to proper format ** 
+**Searching users**
 
 Humair: 
 * Finish Admin Panel
 * Add server callbacks
 * Add solutions page
+* Add_solution form
 * Front end validation
 * Figure out why server hangs
 * Error handling (front-end, 404s, etc.)
