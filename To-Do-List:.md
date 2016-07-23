@@ -11,14 +11,14 @@ Humair:
 
 Nana: 
 
-Templating (populate front-end):
+*Templating (populate front-end):
    * Populate the profile page with user info
 
-Admin: 
+*Admin: 
    * Admin authentication/authorization
    * Server validation (admin)
 
-Session storage in db (done)
+*Session storage in db (done)
    * Make use for recommendation system
    * Other? (not sure)
 
