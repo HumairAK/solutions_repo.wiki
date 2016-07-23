@@ -32,4 +32,5 @@ Kumar:
  * add exam id to each question returned. ? PENDING
  * solutions ? CURRENTLY WORKING ON -- need to add field for solutions provider, and updating.
  * add university field to courses, exams ? PENDING
- * 
+ * Remove Course functionality
+ * Remove User functinality
