@@ -44,7 +44,7 @@ Nana:
    * Other? (not sure)
 
 Waref: 
-* Add solution post request
+* Add solution post request - done kd
 * User profile get requests
 * First/Second/Third... year info
 * Server validation (add_solutions, comment)
@@ -55,7 +55,7 @@ Kumar:
  * 10. comment_history ? DONE
  * 11. solutions_history ? DONE
  * 12. voting for solutions ? DONE
- * 23. A search users function ? DONE
+ * 13. A search users function ? DONE
 
 ****Add ons (later)****
 
