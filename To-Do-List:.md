@@ -63,3 +63,4 @@ Kumar:
 * Add solutions history for user
 * Make it so that users can signin with their facebook accounts (something like that)
 * Profile pictures
+* Instant messaging system
