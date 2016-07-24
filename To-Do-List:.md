@@ -44,7 +44,7 @@ Nana:
    * Other? (not sure)
 
 Waref: 
-* Add solution post request - done kd
+* Add solution post request
 * User profile get requests
 * First/Second/Third... year info
 * Server validation (add_solutions, comment)
