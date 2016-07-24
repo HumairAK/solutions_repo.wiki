@@ -23,9 +23,12 @@ Humair:
 
 Nana: 
 
-* Templating (populate front-end):
-   * Populate the profile page with user info (KINDA DONE - need more info)
+* Implement the messaging system (Inbox)
+* add_user: extra check if username is taken by an admin
+* Admin forms validation
 
+* Templating (populate front-end):
+   * Populate the profile page with user info: 
        ****DATABASE : Need to add more fields to the user, figure out how to store those extra fields. Example: Comment History, Inbox, Following (courses, not users). Remove Friends.****
 
 
