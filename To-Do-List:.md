@@ -6,7 +6,7 @@ Not assigned:
 
  * **Search input parse to proper format** 
 
- * **Searching users**
+ * **Searching users** -- done the backend-kumar
 
 Humair: 
 * Finish Admin Panel
@@ -50,13 +50,12 @@ Waref:
 * Server validation (add_solutions, comment)
 
 Kumar:
- * add exam id to each question returned. ? PENDING
- * solutions ? CURRENTLY WORKING ON -- need to add field for solutions provider, and updating.
- * add university field to courses, exams ? PENDING
- * Remove Course functionality
- * Remove User functinality
- * Edit user info
-
+  * 9. update user info when they comment or post a solution  ? PENDING
+ * 7. add university field to courses, exams ? PENDING
+ * 10. comment_history ? DONE
+ * 11. solutions_history ? DONE
+ * 12. voting for solutions ? DONE
+ * 23. A search users function ? DONE
 
 ****Add ons (later)****
 
