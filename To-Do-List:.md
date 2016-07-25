@@ -9,15 +9,7 @@ Not assigned:
  * **Searching users** -- done the backend-kumar
 
 Humair: 
-* Finish Admin Panel
-    * Need remove_user and remove_course (from database) to implement these functionalities
-    * Add admin panel
-* Add server callbacks
-* Fix Questions page
-* Add solutions page
-* Add_solution form
 * Front end validation
-* Figure out why server hangs
 * Error handling (front-end, 404s, etc.)
 
 
