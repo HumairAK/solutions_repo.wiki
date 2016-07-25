@@ -45,3 +45,4 @@ Kumar:
 * Make it so that users can signin with their facebook accounts (something like that)
 * Profile pictures
 * Instant messaging system
+* Paging system in profile page: Comments and Inbox display
