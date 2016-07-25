@@ -11,6 +11,8 @@ Not assigned:
 Humair: 
 * Front end validation
 * Error handling (front-end, 404s, etc.)
+* User Search
+* Admin Form updating
 
 
 Nana: 
