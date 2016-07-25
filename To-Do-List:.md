@@ -3,9 +3,10 @@ Pending work:
 Not assigned: 
 
  * **Unit Testing**
-
+ * **report.pdf** (worth 10%, needs to get done)
+ * **readme.pdf**
+ * **Live site** (this is required)
  * **Search input parse to proper format** 
-
  * **Searching users** -- done the backend-kumar
 
 Humair: 
