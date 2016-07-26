@@ -5,7 +5,7 @@ Not assigned:
  * **Unit Testing** (4%)
  * **report.pdf** (10%)
      * **Performance measurement** (4%) 
-     * **Security testing procedures ** (4%)
+     * **Security testing procedures** (4%)
  * **readme.pdf** (3%)
  * **Live site** (3%)
 
