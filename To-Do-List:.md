@@ -1,6 +1,6 @@
 Pending work:
 
-PRIORITY (We're missing all of these and they add up to 28% of the final grade): 
+PRIORITY: 
 
  * **Unit Testing** (4%)
  * **report.pdf** (10%)
@@ -8,7 +8,8 @@ PRIORITY (We're missing all of these and they add up to 28% of the final grade):
      * **Security testing procedures** (4%)
  * **readme.pdf** (3%)
  * **Live site** (3%)
-
+Note: We're missing all of these and they add up to 28% of the final grade. 
+Refer to assignment hand out for more details on each specification. 
 
 Humair: 
 * Front end validation
