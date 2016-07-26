@@ -18,21 +18,15 @@ Humair:
 * Error handling (front-end, 404s, etc.)
 
 Nana: 
-
 * Inbox
    * Need to change tab to send message when user sends message (help :(( )
-
 * Documentation of performance measurement (CURRENTLY WORKING ON)
-
 
 * Add user Solutions tab to user profile
 * Add notifications 
 
-
-
 Waref: 
 * First/Second/Third... year info
-* Server validation (search)
 
 Kumar:
  * 7. add university field to courses, exams ? PENDING
