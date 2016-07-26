@@ -22,6 +22,7 @@ Nana:
    * Need to change tab to send message when user sends message
 
 * add_user: extra check if username is taken by an admin
+* Documentation of performance measurement (CURRENTLY WORKING ON)
 
 
 * Add user Solutions tab to user profile
