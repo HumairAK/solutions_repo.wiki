@@ -6,15 +6,10 @@ Not assigned:
  * **report.pdf** (worth 10%, needs to get done)
  * **readme.pdf**
  * **Live site** (this is required)
- * **Search input parse to proper format** 
- * **Searching users** -- done the backend-kumar
 
 Humair: 
 * Front end validation
 * Error handling (front-end, 404s, etc.)
-* User Search
-* Admin Form updating
-
 
 Nana: 
 
