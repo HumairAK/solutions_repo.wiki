@@ -16,6 +16,7 @@ Refer to assignment hand out for more details on each specification.
 Humair: 
 * Front end validation
 * Error handling (front-end, 404s, etc.)
+* Unit testing
 
 Nana: 
 * Inbox
@@ -27,6 +28,7 @@ Nana:
 
 Waref: 
 * First/Second/Third... year info
+* readme.pdf
 
 Kumar:
  * 7. add university field to courses, exams ? PENDING
