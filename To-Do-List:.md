@@ -22,8 +22,13 @@ Nana:
    * Need to change tab to send message when user sends message
 
 * Update Answered, Messages, Comments In profile page
-
 * add_user: extra check if username is taken by an admin
+
+
+* Add user solutions count and Solutions tab to user profile
+* Add notifications 
+
+
 
 Waref: 
 * First/Second/Third... year info
