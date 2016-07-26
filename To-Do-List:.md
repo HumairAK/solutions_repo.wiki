@@ -25,7 +25,7 @@ Nana:
 * add_user: extra check if username is taken by an admin
 
 
-* Add user solutions count and Solutions tab to user profile
+* Add user Solutions tab to user profile
 * Add notifications 
 
 
