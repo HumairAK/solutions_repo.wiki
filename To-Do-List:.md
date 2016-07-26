@@ -27,12 +27,7 @@ Waref:
 * Server validation (add_solutions, comment)
 
 Kumar:
- * 9. update user info when they comment or post a solution  ? DONE
  * 7. add university field to courses, exams ? PENDING
- * 10. comment_history ? DONE
- * 11. solutions_history ? DONE
- * 12. voting for solutions ? DONE
- * 13. A search users function ? DONE
 
 ****Add ons (later)****
 
