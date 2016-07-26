@@ -1,6 +1,6 @@
 Pending work:
 
-PRIORITY: 
+PRIORITY (We're missing all of these and they add up to 28% of the final grade): 
 
  * **Unit Testing** (4%)
  * **report.pdf** (10%)
