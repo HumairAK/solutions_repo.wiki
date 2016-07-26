@@ -21,10 +21,8 @@ Nana:
 * add_user: extra check if username is taken by an admin
 
 Waref: 
-* Add solution post request
-* User profile get requests
 * First/Second/Third... year info
-* Server validation (add_solutions, comment)
+* Server validation (search)
 
 Kumar:
  * 7. add university field to courses, exams ? PENDING
