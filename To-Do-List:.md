@@ -19,7 +19,6 @@ Humair:
 Nana: 
 
 * Inbox
-   * Add Subject, create popup on click with message
    * Sender cannot be receiver
 * Update Answered, Messages, Comments In profile page
 
