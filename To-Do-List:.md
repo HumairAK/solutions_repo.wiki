@@ -7,7 +7,8 @@ PRIORITY:
      * **Performance measurement** (4%) 
      * **Security testing procedures** (4%)
  * **readme.pdf** (3%)
- * **Live site** (3%)
+ * **Live site** (3%) (DONE)
+ * **Populate database ** 
 
 Note: We're missing all of these and they add up to 28% of the final grade. 
 Refer to assignment hand out for more details on each specification. 
