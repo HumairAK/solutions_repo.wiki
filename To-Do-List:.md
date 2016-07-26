@@ -21,7 +21,6 @@ Nana:
 * Inbox
    * Need to change tab to send message when user sends message
 
-* Update Answered, Messages, Comments In profile page
 * add_user: extra check if username is taken by an admin
 
 
