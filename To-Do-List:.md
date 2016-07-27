@@ -19,7 +19,7 @@ Humair:
 * Unit testing
 
 Nana: 
-
+* ADDING EMPTY COMMENTS -- NEED FIXING
 * Error handling (front-end, 404s, etc.)
 * Clean up code/ Commenting
 * Remove unnecessary libraries
