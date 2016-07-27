@@ -21,7 +21,7 @@ Humair:
 Nana: 
 * ADDING EMPTY COMMENTS -- NEED FIXING
 * Error handling (front-end, 404s, etc.)
-* Clean up code/ Commenting
+* Adding error message when verification unsuccessful
 * Add footer pages
 * Remove unnecessary libraries
 * Populate the database
