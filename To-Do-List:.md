@@ -22,6 +22,7 @@ Nana:
 * Inbox
    * Need to change tab to send message when user sends message (help :(( )
 * Clean up code/ Commenting
+* Remove unnecessary libraries
 * Error handling (front-end, 404s, etc.)
 * Populate the database
 
