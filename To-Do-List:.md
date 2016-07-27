@@ -27,6 +27,7 @@ Nana:
 * Populate the database
 
 Later:
+* Profile page show username instead of name
 * Add user Solutions tab to user profile
 * Add notifications 
 
