@@ -19,9 +19,7 @@ Humair:
 * Unit testing
 
 Nana: 
-* Inbox
-   * Need to change tab to send message when user sends message (help :(( )
-* Send Message (require message field)
+
 * Add textarea to solution
 * Error handling (front-end, 404s, etc.)
 * Clean up code/ Commenting
