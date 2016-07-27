@@ -21,8 +21,11 @@ Humair:
 Nana: 
 * Inbox
    * Need to change tab to send message when user sends message (help :(( )
-* Documentation of performance measurement (CURRENTLY WORKING ON)
+* Clean up code/ Commenting
+* Error handling (front-end, 404s, etc.)
+* Populate the database
 
+Later:
 * Add user Solutions tab to user profile
 * Add notifications 
 
