@@ -20,7 +20,6 @@ Humair:
 
 Nana: 
 
-* Add textarea to solution
 * Error handling (front-end, 404s, etc.)
 * Clean up code/ Commenting
 * Remove unnecessary libraries
