@@ -22,6 +22,7 @@ Nana:
 * ADDING EMPTY COMMENTS -- NEED FIXING
 * Error handling (front-end, 404s, etc.)
 * Clean up code/ Commenting
+* Add footer pages
 * Remove unnecessary libraries
 * Populate the database
 
