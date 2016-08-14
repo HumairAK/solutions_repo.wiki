@@ -1,30 +1,30 @@
-        - Login/Security
-	- Spruce up the looks
-	- User/admin profile look change (public as well)
-	- Make the database more efficient
-	- Look for security holes/ Injections
-	- Add Avatars and solution images
-	- More storage space
-	- Improve search engine (might use google api)
-	- Fix upvote/downvote (disable user from upvoting more than once)
-	- Rethink the nav panel
-	- Add recommendation system
-	- Make it more responsive (especially search bar)
-	- Notifications:
-		- notified when messaged
-		- notified about feed for exam questions
-		- option to turn off the notifications
-	- Message system with no refresh
-	- Reduce load on server by adding more scripts on client side
-	- Testing
-	- Report system
-	- Users able to add a new exam, but need to be approved by admin first
-	- Users need to be able to edit/remove their info
-	- Review database remove requests
-	- Separate login for admin
-	- Access user email to welcome new users and send email 
-	- Think of additional features
-	- Paging system for everything: Comments and Inbox display
-	- A button "Interested in this question" for each question in exams
-	- Settings option for user profile
-	- Login forgot password option
+- Login/Security
+- Spruce up the looks
+- User/admin profile look change (public as well)
+- Make the database more efficient
+- Look for security holes/ Injections
+- Add Avatars and solution images
+- More storage space
+- Improve search engine (might use google api)
+- Fix upvote/downvote (disable user from upvoting more than once)
+- Rethink the nav panel
+- Add recommendation system
+- Make it more responsive (especially search bar)
+- Notifications:
+	- notified when messaged
+	- notified about feed for exam questions
+	- option to turn off the notifications
+- Message system with no refresh
+- Reduce load on server by adding more scripts on client side
+- Testing
+- Report system
+- Users able to add a new exam, but need to be approved by admin first
+- Users need to be able to edit/remove their info
+- Review database remove requests
+- Separate login for admin
+- Access user email to welcome new users and send email 
+- Think of additional features
+- Paging system for everything: Comments and Inbox display
+- A button "Interested in this question" for each question in exams
+- Settings option for user profile
+- Login forgot password option
