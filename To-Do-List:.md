@@ -1,47 +1,30 @@
-Pending work:
-
-PRIORITY: 
-
- * **Unit Testing** (4%)
- * **report.pdf** (10%)
-     * **Performance measurement** (4%) 
-     * **Security testing procedures** (4%)
- * **readme.pdf** (3%)
- * **Live site** (3%) (DONE)
- * **Populate database** 
-
-Note: We're missing all of these and they add up to 28% of the final grade. 
-Refer to assignment hand out for more details on each specification. 
-
-Humair: 
-* Front end validation
-* Error handling (front-end, 404s, etc.)
-* Unit testing
-
-Nana: 
-* ADDING EMPTY COMMENTS -- NEED FIXING
-* Error handling (front-end, 404s, etc.)
-* Adding error message when verification unsuccessful
-* Add footer pages
-* Remove unnecessary libraries
-* Populate the database
-
-Later:
-* Profile page show username instead of name
-* Add user Solutions tab to user profile
-* Add notifications 
-
-Waref: 
-* First/Second/Third... year info
-* readme.pdf
-
-Kumar:
- * 7. add university field to courses, exams ? PENDING
-
-****Add ons (later)****
-
-* Add solutions history for user
-* Make it so that users can signin with their facebook accounts (something like that)
-* Profile pictures
-* Instant messaging system
-* Paging system in profile page: Comments and Inbox display
+        - Login/Security
+	- Spruce up the looks
+	- User/admin profile look change (public as well)
+	- Make the database more efficient
+	- Look for security holes/ Injections
+	- Add Avatars and solution images
+	- More storage space
+	- Improve search engine (might use google api)
+	- Fix upvote/downvote (disable user from upvoting more than once)
+	- Rethink the nav panel
+	- Add recommendation system
+	- Make it more responsive (especially search bar)
+	- Notifications:
+		- notified when messaged
+		- notified about feed for exam questions
+		- option to turn off the notifications
+	- Message system with no refresh
+	- Reduce load on server by adding more scripts on client side
+	- Testing
+	- Report system
+	- Users able to add a new exam, but need to be approved by admin first
+	- Users need to be able to edit/remove their info
+	- Review database remove requests
+	- Separate login for admin
+	- Access user email to welcome new users and send email 
+	- Think of additional features
+	- Paging system for everything: Comments and Inbox display
+	- A button "Interested in this question" for each question in exams
+	- Settings option for user profile
+	- Login forgot password option
