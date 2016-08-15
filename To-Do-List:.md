@@ -1,5 +1,5 @@
 Login
-- Login/Security
+- Login/Security (glitches)
 - Login forgot password option
 - Separate login for admin
 - Access user email to welcome new users and send email 
