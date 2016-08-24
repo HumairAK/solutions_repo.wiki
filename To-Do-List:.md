@@ -1,6 +1,6 @@
 Login
 - Login/Security (glitches)
-- Login forgot password option
+- Login forgot password validation
 - Access user email to welcome new users and send email 
 - Bootstrap validation (Client-side)
 
