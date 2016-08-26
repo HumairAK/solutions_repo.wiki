@@ -1,7 +1,7 @@
 Login
 - Login/Security (glitches)
-- Login forgot password validation
 - Access user email to welcome new users and send email 
+- User verification through email
 - Bootstrap validation (Client-side)
 
 User/Admin Info
